@@ -217,7 +217,7 @@ class SettingsStore:
                 return QIcon(pixmap)
         if service.icon and not self.icon_warning(service):
             return QIcon(str(self.icon_path(service.icon)))
-        return QIcon(str(ICONS / "service.svg"))
+        return QIcon(str(ICONS / "simple-click2latlon.svg"))
 
     def _save_icon(self, service: Service, created: list[Path]) -> Service:
         data = service.icon_data
